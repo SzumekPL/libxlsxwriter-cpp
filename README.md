@@ -202,7 +202,7 @@ Besides this: nothing is printed (C writes warnings to stderr), and fractions ha
 <summary><b>Build and test</b></summary>
 <br>
 
-You need CMake 3.24 or newer and a compiler with C++17 or newer. With FetchContent, CMake downloads libxlsxwriter (git, the release tag from the first `GIT_TAG` in `CMakeLists.txt`) and zlib 1.3.2, and builds one static library from them. You do not need a system zlib or libxlsxwriter. It also downloads two headers that replace missing types in C++17: [tl::expected](https://github.com/TartanLlama/expected) v1.3.1 and [span-lite](https://github.com/martinmoene/span-lite) v0.11.0. C++23 does not use them.
+You need CMake 3.24 or newer and a compiler with C++17 or newer. With FetchContent, CMake downloads libxlsxwriter (git, the release tag from the first `GIT_TAG` in `CMakeLists.txt`) and zlib 1.4, and builds one static library from them. You do not need a system zlib or libxlsxwriter. It also downloads two headers that replace missing types in C++17: [tl::expected](https://github.com/TartanLlama/expected) v1.3.1 and [span-lite](https://github.com/martinmoene/span-lite) v0.11.0. C++23 does not use them.
 
 ```powershell
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64
