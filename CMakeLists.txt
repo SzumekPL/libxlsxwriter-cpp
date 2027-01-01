@@ -11,7 +11,7 @@ FetchContent_Declare(libxlsxwriter
 )
 FetchContent_Declare(zlib
     GIT_REPOSITORY https://github.com/madler/zlib.git
-    GIT_TAG        v1.3.2 # the tag of zlib-cpp
+    GIT_TAG        v1.4 # the tag of zlib-cpp
     GIT_SHALLOW    TRUE
     SOURCE_SUBDIR  none
 )
